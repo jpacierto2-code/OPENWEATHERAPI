@@ -1,0 +1,135 @@
+/* ------------------------------
+   Background aesthetic gradient
+--------------------------------*/
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #c3aed6, #a0c4ff, #bde0fe, #ffc8dd);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* Soft moving gradient animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ------------------------------
+   Glass background blur
+--------------------------------*/
+.background-blur {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: rgba(255,255,255,0.5);
+    filter: blur(120px);
+    animation: float 6s infinite ease-in-out;
+}
+
+/* Floating animation */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ------------------------------
+
+--------------------------------*/
+.weather-card {
+    width: 360px;
+    padding: 30px;
+    border-radius: 25px;
+    backdrop-filter: blur(20px);
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    box-shadow: 0px 10px 35px rgba(0,0,0,0.2);
+    text-align: center;
+    animation: fadeIn 1.2s ease;
+}
+
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.title {
+    font-size: 1.7em;
+    color: #ffffff;
+    margin-bottom: 20px;
+    text-shadow: 0px 3px 15px rgba(255,255,255,0.6);
+}
+
+/* ------------------------------
+   Input + Button
+--------------------------------*/
+.input-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    width: 65%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+}
+
+button {
+    padding: 12px 15px;
+    background: #ff9ecd;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.2);
+}
+
+button:hover {
+    background: #ff74b3;
+    transform: scale(1.06);
+}
+
+/* ------------------------------
+   Error message
+--------------------------------*/
+.error {
+    color: #ff2a4a;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* ------------------------------
+   Weather output
+--------------------------------*/
+.weather-output {
+    opacity: 0;
+    margin-top: 20px;
+    color: white;
+    transition: opacity 0.6s ease;
+}
+
+.weather-output p {
+    margin: 6px 0;
+    font-size: 16px;
+}
+
+/* Weather icon floating */
+.icon {
+    margin-top: 10px;
+    widt
